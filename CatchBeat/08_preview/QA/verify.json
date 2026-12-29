@@ -1,0 +1,44 @@
+{
+  "application": "5.0.0",
+  "frames": 432,
+  "markers": [
+    [
+      1,
+      "CAM.01"
+    ],
+    [
+      121,
+      "CAM.02"
+    ],
+    [
+      241,
+      "CAM.03"
+    ],
+    [
+      337,
+      "CAM.04"
+    ]
+  ],
+  "camera_travel_m": [
+    3.8388,
+    4.7013,
+    4.5692,
+    3.6756
+  ],
+  "armatures": 4,
+  "bones": {
+    "Bones.Blue": 19,
+    "Bones.Fly": 25,
+    "Bones.Red": 19,
+    "Bones.Teal": 19
+  },
+  "materials": 65,
+  "meshes": 386,
+  "actions": 16,
+  "samples": 212,
+  "largest_pad_gap_mm": 1.9412,
+  "largest_foot_change_mm": 0.0,
+  "screen_min_px": 120.99,
+  "red_A_muted_pad_mm": 41.027,
+  "restored": true
+}

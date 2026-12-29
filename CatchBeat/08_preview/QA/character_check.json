@@ -1,0 +1,135 @@
+{
+  "frames": 432,
+  "original_source_sha256": "be5b93de681de9e1ef4f2d8d7ddb7daf5692c78cefa6c484eaa6ee4eb2dba26f",
+  "studio_source_sha256": "4b1be0a5f1bf78fa2abfdf9e2cde8d6c77b7bd95f099ba21214ce3d78ff82d32",
+  "source_signatures_match": true,
+  "compared": "base geometry, topology, shape keys, material indices, vertex weights, rest skeleton, pose constraints, character animation curves, all evaluated bone matrices and deformed vertices on all whole frames",
+  "per_role": {
+    "Fly": {
+      "rest": {
+        "vertex_count": 9651,
+        "face_count": 8723,
+        "geometry_and_shapes": "018fa3c7f5d5c3fb6eda41e75f0dc83098a12b187e4f37932df281c9dd93ce4e",
+        "shape_keys": [
+          "Basis",
+          "Blink",
+          "Breath"
+        ],
+        "weights": "2a4234582e0b1f10fcc1c023561901cea26de634ceb0de00c129bb548b45dda2"
+      },
+      "rig": {
+        "count": 25,
+        "bones_and_constraints": "f9d41b70a64f5d6786606ee4e99af6cefb218068266406dbc3226a3ce62fcaa9"
+      },
+      "skeleton_action": {
+        "name": "CH.Fly | rehearsal",
+        "channels": 100,
+        "keys": 43463,
+        "coordinates_and_interpolation": "484f4b65fd656665789bd1ea7eb7f3c4b84ef9fa8934acea801117dfe686d524"
+      },
+      "face_action": {
+        "name": "Suit.FlyAction",
+        "channels": 2,
+        "keys": 54,
+        "coordinates_and_interpolation": "27f1f24afae6f4fa38dfcca22995bd26e2b8fd58df217854690b02ec146a0d83"
+      },
+      "all_frames_pose_and_vertices_sha256": "23b419105c7f5806fec1c742db8af4cb8e89286020e5ff668a6c976b83181a20"
+    },
+    "Red": {
+      "rest": {
+        "vertex_count": 9501,
+        "face_count": 8593,
+        "geometry_and_shapes": "8fe3368fe9daecd4e5deeec201c0ddb82ef036ea98e3e023bf139d638153de9b",
+        "shape_keys": [
+          "Basis",
+          "Blink",
+          "Breath",
+          "Neck.fold",
+          "Neck.turn",
+          "Neck.rise"
+        ],
+        "weights": "067af2ed2dfa965f6342b61e35b1ad58fdfcd12e431316d75db0b8201466f37e"
+      },
+      "rig": {
+        "count": 19,
+        "bones_and_constraints": "5d0fff7eab0bcd0aa217cbe70279a348c50067a36aa5e1c00c87513e54d830e7"
+      },
+      "skeleton_action": {
+        "name": "CH.Red | rehearsal",
+        "channels": 96,
+        "keys": 40620,
+        "coordinates_and_interpolation": "141df199c05e244399ad4e6c2e9515a30f15dca7b32ac6c7a0c8e5a496577b9c"
+      },
+      "face_action": {
+        "name": "Suit.RedAction",
+        "channels": 5,
+        "keys": 693,
+        "coordinates_and_interpolation": "d188c5847362ca8278a06db7cb044d45ba8527c2bbf8168babde187fdd484317"
+      },
+      "all_frames_pose_and_vertices_sha256": "757b76a811a10913a98c5a989545d394c24496e4d2ac01b90d7d0e75c83d12cc"
+    },
+    "Teal": {
+      "rest": {
+        "vertex_count": 8391,
+        "face_count": 7546,
+        "geometry_and_shapes": "9b22927c54febf49debb2afd145b7d698d5f8208bf9233f9b381cda52948b0ba",
+        "shape_keys": [
+          "Basis",
+          "Blink",
+          "Breath"
+        ],
+        "weights": "eb6bb839ba7d9dffa8ce671980d076773f1d80ab6b57a53f674aa3a88133fce6"
+      },
+      "rig": {
+        "count": 19,
+        "bones_and_constraints": "1a20215b352f8568716c414f8b2682e51d4804ef2f5e39d104e4aa12f37ee487"
+      },
+      "skeleton_action": {
+        "name": "CH.Teal | rehearsal",
+        "channels": 93,
+        "keys": 39324,
+        "coordinates_and_interpolation": "bb1be2f4c6bb609d331151e6f177ad5a22420dbd241683f497fe38b23c6d34c4"
+      },
+      "face_action": {
+        "name": "Suit.TealAction",
+        "channels": 2,
+        "keys": 50,
+        "coordinates_and_interpolation": "a053b11240b033650d14be0f9c8cd66c824332780fc34881c5b62e3797a647ef"
+      },
+      "all_frames_pose_and_vertices_sha256": "ea35d016a50547259326799717b3d802cf7299046a104babe1cd54d6b758e2f3"
+    },
+    "Blue": {
+      "rest": {
+        "vertex_count": 8335,
+        "face_count": 7500,
+        "geometry_and_shapes": "3ed807b312deb4141d3f4362f230eda37050d86e229edcbb1b4385ab6e003f7d",
+        "shape_keys": [
+          "Basis",
+          "Blink",
+          "Breath",
+          "Neck.fold",
+          "Neck.turn",
+          "Neck.rise"
+        ],
+        "weights": "74f8dc5f64dc94d3edfc995b9b8e012893db7a04ed53a7693a0a899005664660"
+      },
+      "rig": {
+        "count": 19,
+        "bones_and_constraints": "57fc84e11ec234f8f42245a8494057b9549606ee0ae5f4ee8d9e11c92ab471b5"
+      },
+      "skeleton_action": {
+        "name": "CH.Blue | rehearsal",
+        "channels": 96,
+        "keys": 40620,
+        "coordinates_and_interpolation": "c4280da7619913a3f7016199e703e3da8c4d03425b95dfcedf9877d4e072ab31"
+      },
+      "face_action": {
+        "name": "Suit.BlueAction",
+        "channels": 5,
+        "keys": 697,
+        "coordinates_and_interpolation": "44c1ef0792c7c49042280a3513e90652d89ffe9e23f627506b7726e00273c769"
+      },
+      "all_frames_pose_and_vertices_sha256": "d1a44230c659093de9cdc9e67f1d014a0a13a67059dddc85055a7bef67816396"
+    }
+  }
+}

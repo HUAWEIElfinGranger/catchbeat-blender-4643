@@ -1,0 +1,36 @@
+00:00.328  blend            | Read blend: "fresh/CatchBeat/01_project/CatchBeat.blend"
+00:00.453  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+USING NVIDIA GeForce RTX 3090
+00:04.312  render           | Saved: 'proof/CB_0001.new.png'
+FRAME 1 3090 3.835
+00:08.609  render           | Saved: 'proof/CB_0060.new.png'
+FRAME 60 3090 4.28
+00:13.031  render           | Saved: 'proof/CB_0120.new.png'
+FRAME 120 3090 4.365
+00:17.547  render           | Saved: 'proof/CB_0121.new.png'
+FRAME 121 3090 4.484
+00:21.797  render           | Saved: 'proof/CB_0180.new.png'
+FRAME 180 3090 4.213
+00:28.250  render           | Saved: 'proof/CB_0188.new.png'
+FRAME 188 3090 6.437
+00:33.797  render           | Saved: 'proof/CB_0196.new.png'
+FRAME 196 3090 5.404
+00:38.656  render           | Saved: 'proof/CB_0228.new.png'
+FRAME 228 3090 4.743
+00:42.843  render           | Saved: 'proof/CB_0240.new.png'
+FRAME 240 3090 4.157
+00:46.984  render           | Saved: 'proof/CB_0241.new.png'
+FRAME 241 3090 4.093
+00:51.093  render           | Saved: 'proof/CB_0288.new.png'
+FRAME 288 3090 4.063
+00:54.906  render           | Saved: 'proof/CB_0336.new.png'
+FRAME 336 3090 3.771
+00:59.250  render           | Saved: 'proof/CB_0337.new.png'
+FRAME 337 3090 4.302
+01:03.531  render           | Saved: 'proof/CB_0384.new.png'
+FRAME 384 3090 4.252
+01:07.828  render           | Saved: 'proof/CB_0432.new.png'
+FRAME 432 3090 4.247
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+
+Blender quit

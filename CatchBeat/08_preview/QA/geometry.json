@@ -1,0 +1,18 @@
+{
+  "version": "5.0.0",
+  "whole": 432,
+  "subframes": 2481,
+  "checked_pairs": 1714,
+  "candidate_pairs": 62440,
+  "seam_samples": 6843,
+  "set_boxes": 37,
+  "minimum_set_box_gap_m": 1.02415,
+  "min_sole_mm": -0.0006,
+  "locked_drift_mm": 0.0,
+  "max_pad_mm": 4.54289,
+  "max_pin_mm": 0.0,
+  "transfer_points": 212,
+  "transfer_max_mm": 1.94117,
+  "overlaps": [],
+  "issues": []
+}

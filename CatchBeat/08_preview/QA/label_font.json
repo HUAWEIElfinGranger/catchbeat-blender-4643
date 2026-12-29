@@ -1,0 +1,18 @@
+{
+  "tool": "Pillow 13.0.0",
+  "procedure": "PIL.ImageFont.load_default(size=20), SFNT name table",
+  "sha256": "69853909b940023570964e29cffe30da95aea8de3627736b5cd15ab30143169f",
+  "font_name_records": {
+    "0": "No Rights Reserved.",
+    "1": "Aileron",
+    "2": "Regular",
+    "3": "1.102;UKWN;Aileron-Regular",
+    "4": "Aileron",
+    "5": "Version 1.102;PS 001.102;hotconv 1.0.70;makeotf.lib2.5.58329",
+    "6": "Aileron-Regular",
+    "8": "Sora Sagano",
+    "9": "Sora Sagano",
+    "11": "http://www.dotcolon.net",
+    "12": "http://www.dotcolon.net"
+  }
+}
