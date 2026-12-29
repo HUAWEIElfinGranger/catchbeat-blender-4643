@@ -1,0 +1,24 @@
+00:00.297  blend            | Read blend: "CatchBeat/01_project/CatchBeat.blend"
+CHECK 24 1.5 0 0
+CHECK 48 3.2 0 0
+CHECK 72 6.7 0 0
+CHECK 96 12.9 0 0
+CHECK 120 19.1 0 0
+CHECK 144 22.9 0 0
+CHECK 168 26.2 0 0
+CHECK 192 45.3 0 0
+CHECK 216 56.9 0 0
+CHECK 240 61.0 0 0
+CHECK 264 68.7 0 0
+CHECK 288 75.9 0 0
+CHECK 312 82.7 0 0
+CHECK 336 86.6 0 0
+CHECK 360 88.9 0 0
+CHECK 384 91.1 0 0
+CHECK 408 93.4 0 0
+CHECK 432 95.2 0 0
+{'version': '5.0.0', 'whole': 432, 'subframes': 2481, 'checked_pairs': 1714, 'candidate_pairs': 62440, 'seam_samples': 6843, 'set_boxes': 37, 'minimum_set_box_gap_m': 1.02415, 'min_sole_mm': -0.0006, 'locked_drift_mm': 0.0, 'max_pad_mm': 4.54289, 'max_pin_mm': 0.0, 'transfer_points': 212, 'transfer_max_mm': 1.94117}
+SECTIONS 0 [] 0 []
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 11:06:54)
+
+Blender quit

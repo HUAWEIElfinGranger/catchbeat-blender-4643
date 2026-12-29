@@ -1,0 +1,10 @@
+﻿类别,项目,是否随包提供原件,使用位置,出处或作者,依据,署名或备注
+外来模型与角色,无,否,不适用,自制几何与绑定,01_project/CatchBeat.blend,无外部模型
+外来贴图和环境光,无,否,不适用,自制几何与着色器,02_assets/INTERNAL.md,无贴图库或 HDRI
+动捕与视频素材,无,否,不适用,关键帧和骨骼约束,01_project/CatchBeat.blend,无演员影像
+音频,无,否,不适用,静音,06_audio/SILENT.md,无音乐配音音效
+工程和正片字体,无,否,不适用,无画内文字,rights.md,无字体依赖
+技术核对图标签,Aileron Regular 1.102,否,08_preview 联系表及辅助核对图,Pillow 13.0.0 内置字体 Sora Sagano,08_preview/QA/label_font.json,No Rights Reserved. 仅标签光栅化
+审片页字体,浏览器系统字体,否,index.html,本机已安装字体,仅 CSS 引用,无网络下载
+制作工具,Blender 5.0.0 与 FFmpeg 7.1 及 Python 和 Pillow,否,制作环境,本地工具,TESTS.md,未分发程序或代码库
+AI 辅助,OpenAI Codex,否,创作与脚本工作流,承接方本次会话,rights.md,无第三方素材文件
